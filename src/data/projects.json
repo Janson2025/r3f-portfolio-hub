@@ -55,11 +55,11 @@
     "caseStudy": []
   },
   {
-    "id": "prototype",
-    "slug": "prototype",
-    "title": "3D Prototype Cube",
-    "summary": "A proof-of-concept demonstrating interactive cube behavior, param-driven meshes, lighting systems, and real-time rendering.",
-    "description": "A proof-of-concept demonstrating interactive cube behavior, param-driven meshes, lighting systems, and real-time rendering.",
+    "id": "MaterialStudio",
+    "slug": "MaterialStudio",
+    "title": "Material studio",
+    "summary": "A texture painting and material designing studio for react three fiber materials.",
+    "description": "A texture painting and material designing studio for react three fiber materials.",
     "role": null,
     "status": "prototype",
     "visibility": "published",
@@ -69,13 +69,13 @@
     ],
     "featured": false,
     "sortOrder": 30,
-    "image": "/images/backgrounds/r3f-prototype.png",
+    "image": "/images/backgrounds/MaterialStudio.png",
     "imageAlt": "3D Prototype Cube project preview",
     "links": [
       {
         "kind": "demo",
         "label": "Open live demo",
-        "url": "https://r3f-prototype.onrender.com/"
+        "url": "https://material-studio-ten.vercel.app/"
       }
     ],
     "caseStudy": []
@@ -635,7 +635,7 @@
       {
         "kind": "demo",
         "label": "Open live demo",
-        "url": "https://3dfruitmerge.vercel.app/"
+        "url": "https://paintby-number-image-generator.vercel.app/"
       }
     ],
     "caseStudy": []

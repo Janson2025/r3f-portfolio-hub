@@ -125,11 +125,11 @@
       }
     },
     {
-      "id": "prototype",
+      "id": "MaterialStudio",
       "priority": 2,
       "block": [
         1,
-        2,
+        1,
         0
       ],
       "face": "top",
@@ -297,7 +297,7 @@
         "lights": {
           "ambient": 8.95,
           "directional": 1.15,
-          "Enviorment": 0.1,
+          "Enviorment": 1.0,
           "dirs": [
             {
               "position": [
@@ -305,7 +305,7 @@
                 2.2,
                 1
               ],
-              "intensity": 1.1
+              "intensity": 5.1
             },
             {
               "position": [
@@ -1238,6 +1238,50 @@
         "distance": 0,
         "mesh": {
           "type": "paintByNumber",
+          "props": {
+            "rotation": [
+              0.63,
+              0,
+              0
+            ],
+            "position": [
+              0,
+              -0.09,
+              0
+            ],
+            "scale": 0.8
+          }
+        },
+        "animation": {
+          "type": "spin",
+          "params": {
+            "speed": 0.3,
+            "axis": [
+              0,
+              1,
+              0
+            ]
+          }
+        },
+        "lights": {
+          "preset": "studioKey",
+          "ambient": 0.55
+        },
+        "background": {
+          "opacity": 0.2
+        }
+      }
+    },
+    {
+      "id": "dataAnalysisStudio",
+      "priority": 1,
+      "preview": {
+        "color": "#536473"
+      },
+      "portal": {
+        "distance": 0,
+        "mesh": {
+          "type": "cone",
           "props": {
             "rotation": [
               0.63,
