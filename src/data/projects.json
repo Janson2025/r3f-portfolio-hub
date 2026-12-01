@@ -666,5 +666,32 @@
       }
     ],
     "caseStudy": []
+  },
+  {
+    "id": "OriamiStudio",
+    "slug": "OriamiStudio",
+    "title": "Oriami Studio",
+    "summary": "A website that enables the folding of oragami in 3d",
+    "description": "A website that enables the folding of oragami in 3d",
+    "role": null,
+    "status": null,
+    "visibility": "published",
+    "discipline": "Web apps",
+    "tags": [
+      "Game",
+      "Web Development"
+    ],
+    "featured": false,
+    "sortOrder": 210,
+    "image": "/images/backgrounds/oragami-studio.png",
+    "imageAlt": "visual effects library",
+    "links": [
+      {
+        "kind": "demo",
+        "label": "Open live demo",
+        "url": "https://origami-studio-azure.vercel.app/"
+      }
+    ],
+    "caseStudy": []
   }
 ]

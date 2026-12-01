@@ -1359,6 +1359,50 @@
           "opacity": 0.2
         }
       }
+    },
+    {
+      "id": "OriamiStudio",
+      "priority": 2,
+      "preview": {
+        "color": "#536473"
+      },
+      "portal": {
+        "distance": 0,
+        "mesh": {
+          "type": "plane",
+          "props": {
+            "rotation": [
+              0.63,
+              0,
+              0
+            ],
+            "position": [
+              0,
+              -0.09,
+              0
+            ],
+            "scale": 0.8
+          }
+        },
+        "animation": {
+          "type": "spin",
+          "params": {
+            "speed": 0.3,
+            "axis": [
+              0,
+              1,
+              0
+            ]
+          }
+        },
+        "lights": {
+          "preset": "studioKey",
+          "ambient": 0.55
+        },
+        "background": {
+          "opacity": 0.2
+        }
+      }
     }
   ]
 }
